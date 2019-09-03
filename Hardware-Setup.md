@@ -8,13 +8,13 @@
 |  | SCL | SCL (Pulled Up)| 
 | MIDI IN |  |RX | Needs a 6N138 chip to normalize input voltage.
 | MIDI Out |  |TX | Raspiberry pi is 3.3V out. Midi requires 5V out. 7414 double inverter circuit is required|
-| Up Button |GND |GPIO 17 | Software pulled up. on if grounded.|
-| Down Button |GND |GPIO 22 | Software pulled up. on if grounded.|
-| Left Button |GND |GPIO 27 | Software pulled up. on if grounded.|
-| Right Button |GND | GPIO 23 | Software pulled up. on if grounded.|
-| Center Button |GND | GPIO 23 | Software pulled up. on if grounded.|
-| Enter Button (A)|GND | GPIO 5 | Software pulled up. on if grounded.|
-| ReturnButton (B)|GND | GPIO 6 | Software pulled up. on if grounded.|
+| Up Button |GND |GPIO 17 | Software pulled up. Grounded is on.|
+| Down Button |GND |GPIO 22 | Software pulled up. Grounded is on.|
+| Left Button |GND |GPIO 27 | Software pulled up. Grounded is on.|
+| Right Button |GND | GPIO 23 | Software pulled up. Grounded is on.|
+| Center Button |GND | GPIO 23 | Software pulled up. Grounded is on.|
+| Enter Button (A)|GND | GPIO 5 | Software pulled up. Grounded is on.|
+| ReturnButton (B)|GND | GPIO 6 | Software pulled up. Grounded is on.|
 
 
 ## OLED and Fuel Gauge setting Configuration
@@ -40,6 +40,13 @@ batteryConfig = {
 
 ##### Don't know what is the  device's i2c address?
 You can run the following command in the terminal to get the OLED's I2C address.  
-```sudo i2cdetect -y 1```  
+```bash
+sudo apt-get install -y python-smbus
+sudo apt-get install -y i2c-tools
+``` 
+Once installation is complete then run to get current connected address 
+```bash
+sudo i2cdetect -y 1
+```
 or you can follow this guide by adafruit: [Adafruit 128x64 OLED Bonnet for Raspberry Pi](https://learn.adafruit.com/adafruit-128x64-oled-bonnet-for-raspberry-pi/usage)  
 The address of the MAX1704 can also be detected if connected.
