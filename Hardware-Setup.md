@@ -2,19 +2,19 @@
 ### Raspberry Pi Zero Connections  
 | Device | Device Pin | GPIO Pin| Description |
 | --- | --- | --- | --- |
-| `OLED` | SDA | SDA | The project is tested with both SSD1306 and SH1106 oled displays 
+| OLED | SDA | SDA | The project is tested with both SSD1306 and SH1106 oled displays 
 |  | SCL | SCL |
 | Fuel Gauge | SDA | SDA (Pulled Up)| Used for detect remain battery life by using MAX1704 Chipset. This is optional and can be disables in the config.py
 |  | SCL | SCL (Pulled Up)| 
 | MIDI IN |  |RX | Needs a 6N138 chip to normalize input voltage.
 | MIDI Out |  |TX | Raspiberry pi is 3.3V out. Midi requires 5V out. 7414 double inverter circuit is required|
-| Up Button |GND |GPIO 17
-| Down Button |GND |GPIO 22
-| Left Button |GND |GPIO 27
-| Right Button |GND | GPIO 23
-| Center Button |GND | GPIO 23
-| Enter Button (A)|GND | GPIO 5
-| ReturnButton (B)|GND | GPIO 6
+| Up Button |GND |GPIO 17 | Software pulled up. on if grounded.|
+| Down Button |GND |GPIO 22 | Software pulled up. on if grounded.|
+| Left Button |GND |GPIO 27 | Software pulled up. on if grounded.|
+| Right Button |GND | GPIO 23 | Software pulled up. on if grounded.|
+| Center Button |GND | GPIO 23 | Software pulled up. on if grounded.|
+| Enter Button (A)|GND | GPIO 5 | Software pulled up. on if grounded.|
+| ReturnButton (B)|GND | GPIO 6 | Software pulled up. on if grounded.|
 
 
 ## OLED and Fuel Gauge setting Configuration
